@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clip-ledger"
+version = "0.1.0"
+description = "Track pay-per-view clipping campaigns: clip states, view thresholds and honest payout estimates"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mohamed Aidi" }]
+keywords = ["clipping", "creator", "tiktok", "payout", "ledger"]
+
+[project.scripts]
+clip-ledger = "clip_ledger.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
